@@ -5,7 +5,7 @@ const CLOUD = (() => {
   let sb = null, user = null, last = '';
   const subs = [];
   const ES = {
-    'Invalid login credentials': 'Correo o contraseña incorrectos.',
+    'Invalid login credentials': 'Correo o contraseña incorrectos. Si es la primera vez, usa “Crear cuenta”.',
     'Email not confirmed': 'Falta confirmar el correo: abre el enlace que te llegó y vuelve a intentar.',
     'User already registered': 'Ese correo ya tiene cuenta. Usa “Iniciar sesión”.',
     'Password should be at least 6 characters.': 'La contraseña debe tener al menos 6 caracteres.'
