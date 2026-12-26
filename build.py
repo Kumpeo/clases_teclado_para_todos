@@ -1,9 +1,10 @@
-"""Arma index.html a partir de src/app.html + src/dsp.js.
+"""Arma index.html: inserta los módulos de src/ en src/app.html.
 Uso: python build.py"""
 from pathlib import Path
 raiz = Path(__file__).parent
+ORDEN = ["dsp.js", "content.js", "art.js", "staff.js", "game.js", "cloud.js", "app.js"]
 app = (raiz / "src" / "app.html").read_text(encoding="utf-8")
-dsp = (raiz / "src" / "dsp.js").read_text(encoding="utf-8")
-assert "/*DSP*/" in app, "Falta el marcador /*DSP*/ en src/app.html"
-(raiz / "index.html").write_text(app.replace("/*DSP*/", dsp), encoding="utf-8")
-print("index.html generado")
+assert "/*JS*/" in app, "Falta el marcador /*JS*/ en src/app.html"
+js = "\n".join((raiz / "src" / f).read_text(encoding="utf-8") for f in ORDEN)
+(raiz / "index.html").write_text(app.replace("/*JS*/", js), encoding="utf-8")
+print("index.html generado con", ", ".join(ORDEN))
