@@ -1,4 +1,4 @@
-# Taller PSR-E360
+# Clases de teclado para todos
 
 Curso interactivo de teclado para el Yamaha PSR-E360B, pensado para niños desde 5 años y para adultos. Escucha lo que se toca por el micrófono y valida notas, acordes, pulso y canciones.
 

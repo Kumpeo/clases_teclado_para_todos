@@ -1,4 +1,4 @@
-/* Taller PSR-E360: estado, audio, ejercicios, recompensas, perfiles, panel del adulto y nube. */
+/* Clases de teclado para todos: estado, audio, ejercicios, recompensas, perfiles, panel del adulto y nube. */
 {
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
