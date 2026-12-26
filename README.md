@@ -2,7 +2,7 @@
 
 Curso interactivo de teclado para el Yamaha PSR-E360B, pensado para niños desde 5 años y para adultos. Escucha lo que se toca por el micrófono y valida notas, acordes, pulso y canciones.
 
-**Dirección:** https://kumpeo.github.io/taller-psr-e360/
+**Dirección:** https://kumpeo.github.io/clases_teclado_para_todos/
 
 Todo es gratis: HTML y JavaScript propio, Web Audio API, GitHub Pages y Supabase (plan gratuito) para respaldar el avance.
 
@@ -36,8 +36,8 @@ Todo es gratis: HTML y JavaScript propio, Web Audio API, GitHub Pages y Supabase
 
 Primera vez en cada computador:
 ```powershell
-git clone https://github.com/Kumpeo/taller-psr-e360.git
-cd taller-psr-e360
+git clone https://github.com/Kumpeo/clases_teclado_para_todos.git
+cd clases_teclado_para_todos
 ```
 Cada vez:
 1. `git pull`

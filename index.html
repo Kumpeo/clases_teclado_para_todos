@@ -1050,7 +1050,7 @@ function stopSrc() {
 const status = (t, cls = '') => { const s = $('#status'); s.textContent = t; s.className = 'status ' + cls; };
 async function startMic() {
   await ctx();
-  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) return status('Aquí no hay acceso al micrófono. Abre el curso desde su dirección web (kumpeo.github.io/taller-psr-e360).', 'err');
+  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) return status('Aquí no hay acceso al micrófono. Abre el curso desde su dirección web (kumpeo.github.io/clases_teclado_para_todos).', 'err');
   try {
     const st = await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: false, noiseSuppression: false, autoGainControl: false}});
     stopSrc(); A.stream = st; A.src = A.ctx.createMediaStreamSource(st); A.src.connect(A.input);
@@ -1699,7 +1699,7 @@ async function syncAll() {
 function renderCloudStatus() { const s = document.getElementById('cst'); if (s) s.textContent = syncMsg; }
 function renderCloud() {
   const pb = $('#pbody'), u = CLOUD.user();
-  if (!CLOUD.available()) { pb.innerHTML = '<p>La nube no está disponible en esta vista. Abre el curso desde kumpeo.github.io/taller-psr-e360.</p>'; return; }
+  if (!CLOUD.available()) { pb.innerHTML = '<p>La nube no está disponible en esta vista. Abre el curso desde kumpeo.github.io/clases_teclado_para_todos.</p>'; return; }
   if (u) {
     pb.innerHTML = `<p>Sesión iniciada como <b>${esc(u.email)}</b>. El avance de todos los perfiles se respalda solo y se puede abrir en otro dispositivo con la misma cuenta.</p>
       <div class="exbar"><button class="btn felt" id="syn">Sincronizar ahora</button><button class="btn ghost" id="out">Cerrar sesión</button></div><div class="msg" id="cst">${esc(syncMsg)}</div>
